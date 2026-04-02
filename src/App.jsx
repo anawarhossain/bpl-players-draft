@@ -1,9 +1,10 @@
 import "./App.css";
+import Navbar from "./components/ui/Navbar";
 
 function App() {
   return (
     <div>
-      <h1 className="text-4xl text-red-500">Lorem ipsum dolor sit amet.</h1>
+      <Navbar />
     </div>
   );
 }

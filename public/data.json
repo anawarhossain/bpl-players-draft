@@ -1,0 +1,102 @@
+[
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 94,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": 6000000,
+    "playerImg": "https://i.ibb.co/hJdv2NJp/shakib-al-hasan.jpg"
+  },
+  {
+    "playerName": "Litton Das",
+    "playerCountry": "Bangladesh",
+    "playerType": "Wicketkeeper Batter",
+    "rating": 89,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "None",
+    "price": 7000000,
+    "playerImg": "https://i.ibb.co/P7njChg/litton-das.jpg"
+  },
+  {
+    "playerName": "Towhid Hridoy",
+    "playerCountry": "Bangladesh",
+    "playerType": "Batter",
+    "rating": 87,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 9200000,
+    "playerImg": "https://i.ibb.co/zVVYLCtJ/Towhid-Hridoy.jpg"
+  },
+  {
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playerType": "Bowler",
+    "rating": 91,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 6000000,
+    "playerImg": "https://i.ibb.co/1GzTVwrc/Mustafizur-Rahman.jpg"
+  },
+  {
+    "playerName": "Alex Hales",
+    "playerCountry": "England",
+    "playerType": "Batter",
+    "rating": 88,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 4500000,
+    "playerImg": "https://i.ibb.co/JwPV1V3R/Alex-Hales.jpg"
+  },
+  {
+    "playerName": "Mehidy Hasan Miraz",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 86,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 6000000,
+    "playerImg": "https://i.ibb.co/tPDTKH7s/Mehidy-Hasan-Miraz.jpg"
+  },
+  {
+    "playerName": "Mohammad Amir",
+    "playerCountry": "Pakistan",
+    "playerType": "Bowler",
+    "rating": 90,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "price": 4200000,
+    "playerImg": "https://i.ibb.co/6RLD7Hf4/Mohammad-Amir.jpg"
+  },
+  {
+    "playerName": "Taskin Ahmed",
+    "playerCountry": "Bangladesh",
+    "playerType": "Bowler",
+    "rating": 88,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 6000000,
+    "playerImg": "https://i.ibb.co/DHQ3sBgw/Taskin-Ahmed.jpg"
+  },
+  {
+    "playerName": "Saim Ayub",
+    "playerCountry": "Pakistan",
+    "playerType": "Batter",
+    "rating": 84,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 3500000,
+    "playerImg": "https://i.ibb.co/cc15sBVf/Saim-Ayub.jpg"
+  },
+  {
+    "playerName": "Mushfiqur Rahim",
+    "playerCountry": "Bangladesh",
+    "playerType": "Wicketkeeper Batter",
+    "rating": 85,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "None",
+    "price": 3500000,
+    "playerImg": "https://i.ibb.co/TDXGw6yH/Mushfiqur-Rahim.jpg"
+  }
+]

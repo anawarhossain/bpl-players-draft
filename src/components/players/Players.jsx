@@ -12,7 +12,7 @@ const Players = ({
   const playerDatas = use(playerDataPromise);
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 ">
+    <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 ">
       {playerDatas.map((player, index) => {
         return (
           <PlayersCart

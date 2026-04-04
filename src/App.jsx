@@ -4,6 +4,7 @@ import Navbar from "./components/ui/Navbar";
 import Banner from "./components/ui/Banner";
 import Players from "./components/players/Players";
 import SelectPlayers from "./components/players/SelectPlayers";
+import Footer from "./components/ui/Footer";
 
 const getPlayerData = async () => {
   const res = await fetch("/data.json");
@@ -13,8 +14,7 @@ const getPlayerData = async () => {
 const playerDataPromise = getPlayerData();
 
 function App() {
-  
-const playerLenth = use(playerDataPromise);
+  const playerLenth = use(playerDataPromise);
   const [coin, setCoin] = useState(50000000);
   const [playerSelect, setPlayerSelect] = useState([]);
   const [activeTab, setActiveTab] = useState("Available");
@@ -67,8 +67,10 @@ const playerLenth = use(playerDataPromise);
           setPlayerSelect={setPlayerSelect}
           coin={coin}
           setCoin={setCoin}
+          handleTab={handleTab}
         />
       )}
+      <Footer />
     </div>
   );
 }

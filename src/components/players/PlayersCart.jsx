@@ -12,20 +12,30 @@ const PlayersCart = ({
   const [loading, setLoading] = React.useState(true);
 
   const handleChoosePlayer = (player) => {
-    let remainingCoin = coin - player.price;
-    if (remainingCoin >= 0 && coin > player.price) {
-      setCoin(remainingCoin);
-      toast("Succesfully add");
-    } else {
-      toast.error("Not enough coin to purchase this player");
+    const isAlreadySelected = playerSelect.find(
+      (selected) => selected.playerName === player.playerName,
+    );
+
+    if (isAlreadySelected) {
+      toast.error(`${player.playerName} is already in your team!`);
       return;
     }
+
+    if (coin < player.price) {
+      toast.error("Not enough coins to purchase this player!");
+      return;
+    }
+
+    let remainingCoin = coin - player.price;
+
+    setCoin(remainingCoin);
     setPlayerSelect([...playerSelect, player]);
+    toast.success(`${player.playerName} successfully added`);
   };
 
   return (
     <div>
-      <div className="flex flex-col space-y-4 p-6 border border-[#E8E8E8] rounded-lg bg-gray-50">
+      <div className="flex flex-col h-full space-y-4 p-6 border border-[#E8E8E8] rounded-lg bg-gray-50">
         <div className="relative flex flex-col">
           {loading && (
             <span className="loading loading-spinner loading-lg absolute"></span>
@@ -37,7 +47,7 @@ const PlayersCart = ({
             className={loading ? "opacity-0" : "opacity-100 transition-opacity"}
           />
         </div>
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 font-bold text-2xl">
           <User size={30} color="black" strokeWidth={2} />
           <p>{player.playerName}</p>
         </div>
